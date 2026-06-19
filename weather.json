@@ -1,0 +1,32 @@
+[
+  {
+    "date": "2026-06-18",
+    "temperature": 22.5,
+    "description": "Солнечно"
+  },
+  {
+    "date": "2026-06-17",
+    "temperature": 19.0,
+    "description": "Облачно"
+  },
+  {
+    "date": "2026-06-19",
+    "temperature": 22.5,
+    "description": "Солнечно"
+  },
+  {
+    "date": "2026-06-19",
+    "temperature": 22.5,
+    "description": "12"
+  },
+  {
+    "date": "2026-06-19",
+    "temperature": 1e+25,
+    "description": "Погодка."
+  },
+  {
+    "date": "2026-06-19",
+    "temperature": 30.0,
+    "description": "Солнечно"
+  }
+]
